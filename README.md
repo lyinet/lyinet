@@ -1,9 +1,9 @@
 ### 最近提交
 
 <!-- commits starts -->
-- [glance](https://github.com/lyinet/glance)：history round14（2026-12-31）
-- [lumora](https://github.com/lyinet/lumora)：export queue round15 withdrawn（2026-12-31）
-- [lumen-finder](https://github.com/lyinet/lumen-finder)：extraction round15（2026-12-31）
-- [neon-ai](https://github.com/lyinet/neon-ai)：real voice model download and stats generation（2026-12-31）
-- [neon-ai](https://github.com/lyinet/neon-ai)：poster export and README chapter（2026-12-31）
+- [glance](https://github.com/lyinet/glance)：printable flashcards export for today's queue（2027-01-01）
+- [lumora](https://github.com/lyinet/lumora)：duplicate and similar screenshot cleanup with protected review（2027-01-01）
+- [quya](https://github.com/lyinet/quya)：generation history and parameter replay (S24)（2027-01-01）
+- [lumen-finder](https://github.com/lyinet/lumen-finder)：smart collections for favorites and recent files（2027-01-01）
+- [quya](https://github.com/lyinet/quya)：version tags and search with save recovery (S23)（2027-01-01）
 <!-- commits ends -->

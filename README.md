@@ -1,9 +1,9 @@
 ### 最近提交
 
 <!-- commits starts -->
-- [glance](https://github.com/lyinet/glance)：printable flashcards export for today's queue（2027-01-01）
-- [lumora](https://github.com/lyinet/lumora)：duplicate and similar screenshot cleanup with protected review（2027-01-01）
-- [quya](https://github.com/lyinet/quya)：generation history and parameter replay (S24)（2027-01-01）
-- [lumen-finder](https://github.com/lyinet/lumen-finder)：smart collections for favorites and recent files（2027-01-01）
-- [quya](https://github.com/lyinet/quya)：version tags and search with save recovery (S23)（2027-01-01）
+- [lumen-finder](https://github.com/lyinet/lumen-finder)：copy and download visible recent/frequent list as Markdown（2027-01-02）
+- [quya](https://github.com/lyinet/quya)：download HTML table and copy compact JSON of visible generation history (S62/…（2027-01-02）
+- [glance](https://github.com/lyinet/glance)：copy headerless CSV rows and compact JSON of visible mastered words（2027-01-02）
+- [quya](https://github.com/lyinet/quya)：download plain text list and copy HTML table (S60/S61)（2027-01-02）
+- [glance](https://github.com/lyinet/glance)：copy and download visible mastered words as plain text（2027-01-02）
 <!-- commits ends -->
